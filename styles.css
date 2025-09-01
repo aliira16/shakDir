@@ -1,0 +1,45 @@
+body {
+  background-color: rgb(41, 0, 41);
+  text-align: center;
+}
+h1 {
+  text-transform: capitalize;
+  font-family: "Pacifico", cursive;
+  font-size: 5em;
+  color: white;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  margin: 20px auto;
+  width: fit-content;
+  gap: 30px;
+}
+
+.main .pick {
+  height: 200px;
+  width: 200px;
+  border: 5px white solid;
+  border-radius: 15px;
+}
+
+.first {
+  background-color: red;
+}
+
+.second {
+  background-color: green;
+}
+
+.thred {
+  background-color: yellow;
+}
+
+.fourth {
+  background-color: blue;
+}
+
+.pressed {
+  opacity: 15%;
+}
